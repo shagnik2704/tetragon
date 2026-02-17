@@ -114,7 +114,7 @@ preload_arg(struct pt_regs *ctx, struct event_config *config, int index)
 
 	extract_arg(config, index, &a, true);
 
-	ty = config->arg[arg_index];
+	ty = config->arg[index];
 
 	probe_read(&a, sizeof(a), &a);
 
