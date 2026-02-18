@@ -37,7 +37,8 @@ PROGS = sigkill-tester \
 	usdt-resolve \
 	uretprobe \
 	uprobe-resolve \
-	regs-override
+	regs-override \
+	uprobe-simple
 
 LIBS = libuprobe.so
 
